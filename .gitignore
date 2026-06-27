@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Test sandboxes
+.test-*/
+.test-*
+.test-user-data*/
+.test-user-data*
+.test-documents-pdf/
+.test-pdf-sandbox/
+.test-user-documents-lifecycle/
+
+# App local outputs/config in development
+.test-user-data/
+.test-user-data-config/
+.test-user-data-logger/
+.test-user-data-output/
+.test-user-data-lifecycle/
+.test-user-data-plugins/
+.test-user-data-pdf/
+outputs/
+logs/
+config.json
